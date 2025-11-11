@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.toggole-button{
+    @apply bg-fuchsia-100 cursor-pointer text-lg font-semibold text-fuchsia-500 py-2.5 px-3
+}
